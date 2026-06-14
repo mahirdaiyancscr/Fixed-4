@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+    background: #f8fafc;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex min-h-11 items-center gap-2 rounded-md bg-trust px-4 py-2 text-sm font-black text-white transition hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-trust focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex min-h-11 items-center gap-2 rounded-md border border-slate-200 bg-white px-4 py-2 text-sm font-black text-ink transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-trust focus:ring-offset-2;
+  }
+
+  .icon-btn {
+    @apply inline-grid h-10 w-10 place-items-center rounded-md border border-slate-200 bg-white transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-trust focus:ring-offset-2;
+  }
+
+  .field {
+    @apply w-full rounded-md border border-slate-200 bg-white px-4 py-3 text-sm text-ink outline-none transition placeholder:text-slate-400 focus:border-trust focus:ring-2 focus:ring-trust/20;
+  }
+}
